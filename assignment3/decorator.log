@@ -1,0 +1,36 @@
+function: my_function
+positional parameters: none
+keyword parameters: none
+return: None
+function: my_second_function
+positional parameters: (1, 2, 3)
+keyword parameters: none
+return: True
+function: my_third_function
+positional parameters: none
+keyword parameters: {'food': 'pizza', 'animal': 'dog'}
+return: <function logger_decorator at 0x10423b740>
+function: my_function
+positional parameters: none
+keyword parameters: none
+return: None
+function: my_second_function
+positional parameters: (1, 2, 3)
+keyword parameters: none
+return: True
+function: my_third_function
+positional parameters: none
+keyword parameters: {'food': 'pizza', 'animal': 'dog'}
+return: <function logger_decorator at 0x10494f600>
+function: my_function
+positional parameters: none
+keyword parameters: none
+return: None
+function: my_second_function
+positional parameters: (1, 2, 3)
+keyword parameters: none
+return: True
+function: my_third_function
+positional parameters: none
+keyword parameters: {'food': 'pizza', 'animal': 'dog'}
+return: <function logger_decorator at 0x100c73600>
